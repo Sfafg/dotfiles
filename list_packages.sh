@@ -1,2 +1,2 @@
-pacman -Qqen > packages.txt
-pacman -Qqem > aur-packages.txt
+pacman -Qqen > packages/packages.txt
+pacman -Qqem > packages/aur-packages.txt
